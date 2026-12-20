@@ -1,10 +1,6 @@
 <h1 align="left">Hi <img src="https://raw.githubusercontent.com/kaueMarques/kaueMarques/master/hi.gif" width="30px">, I'm André Santos Pinto</h1>
 
-- 👀 I’m interested in learning programming laguages.
-
-- 🌱 I’m currently learning JAVASCRIPT, NODE.JS & GO.
-
-- 💞️ I’m looking to collaborate on new pojects related with blockchain.
+- 💞️ I’m looking to collaborate on new pojects.
 
 <br><br>
 
